@@ -1,7 +1,14 @@
 {
     "init_sent": true,
     "XAUUSD_5m": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "SHORT",
+            "entry": 3662.255,
+            "sl": 3665.62,
+            "tp": 3658.1160500000005,
+            "time": "2026-11-30 05:40:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "XAUUSD_15m": {
@@ -21,14 +28,7 @@
         "cooldown_until": null
     },
     "EURUSD_30m": {
-        "active_trade": {
-            "dir": "SHORT",
-            "entry": 1.09312,
-            "sl": 1.09354,
-            "tp": 1.0926034000000002,
-            "time": "2026-11-29 19:00:00",
-            "status": "PENDING"
-        },
+        "active_trade": null,
         "cooldown_until": null
     },
     "EURUSD_1h": {
@@ -38,49 +38,35 @@
     "GBPUSD_30m": {
         "active_trade": {
             "dir": "SHORT",
-            "entry": 1.31038,
-            "sl": 1.31064,
-            "tp": 1.3100602000000001,
-            "time": "2026-11-29 19:00:00",
+            "entry": 1.30759,
+            "sl": 1.30924,
+            "tp": 1.3055605000000001,
+            "time": "2026-11-30 04:30:00",
             "status": "PENDING"
         },
         "cooldown_until": null
     },
     "GBPUSD_1h": {
-        "active_trade": {
-            "dir": "SHORT",
-            "entry": 1.3103,
-            "sl": 1.31074,
-            "tp": 1.3097588,
-            "time": "2026-11-29 19:00:00",
-            "status": "PENDING"
-        },
-        "cooldown_until": null
-    },
-    "USDJPY_30m": {
-        "active_trade": {
-            "dir": "SHORT",
-            "entry": 159.544,
-            "sl": 159.658,
-            "tp": 159.40378000000004,
-            "time": "2026-11-29 19:00:00",
-            "status": "PENDING"
-        },
-        "cooldown_until": null
-    },
-    "USDJPY_1h": {
         "active_trade": null,
         "cooldown_until": null
     },
-    "AUDUSD_30m": {
+    "USDJPY_30m": {
+        "active_trade": null,
+        "cooldown_until": null
+    },
+    "USDJPY_1h": {
         "active_trade": {
-            "dir": "SHORT",
-            "entry": 0.66454,
-            "sl": 0.66493,
-            "tp": 0.6640603,
-            "time": "2026-11-29 19:00:00",
+            "dir": "LONG",
+            "entry": 159.514,
+            "sl": 159.374,
+            "tp": 159.68620000000004,
+            "time": "2026-11-30 03:00:00",
             "status": "PENDING"
         },
+        "cooldown_until": null
+    },
+    "AUDUSD_30m": {
+        "active_trade": null,
         "cooldown_until": null
     },
     "AUDUSD_1h": {
@@ -88,25 +74,11 @@
         "cooldown_until": null
     },
     "USDCAD_30m": {
-        "active_trade": {
-            "dir": "LONG",
-            "entry": 1.42514,
-            "sl": 1.42453,
-            "tp": 1.4258903,
-            "time": "2026-11-29 19:00:00",
-            "status": "PENDING"
-        },
+        "active_trade": null,
         "cooldown_until": null
     },
     "USDCAD_1h": {
-        "active_trade": {
-            "dir": "LONG",
-            "entry": 1.42514,
-            "sl": 1.4245,
-            "tp": 1.4259272,
-            "time": "2026-11-29 19:00:00",
-            "status": "PENDING"
-        },
+        "active_trade": null,
         "cooldown_until": null
     }
 }
