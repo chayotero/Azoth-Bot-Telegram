@@ -1,33 +1,40 @@
 {
     "init_sent": true,
     "XAUUSD_5m": {
-        "active_trade": {
-            "dir": "SHORT",
-            "entry": 3624.515,
-            "sl": 3630.925,
-            "tp": 3616.6306999999997,
-            "time": "2026-11-30 18:10:00",
-            "status": "PENDING"
-        },
+        "active_trade": null,
         "cooldown_until": null
     },
     "XAUUSD_15m": {
         "active_trade": {
             "dir": "SHORT",
-            "entry": 3628.24,
-            "sl": 3636.07,
-            "tp": 3618.609099999999,
-            "time": "2026-11-30 18:00:00",
+            "entry": 3633.875,
+            "sl": 3654.07,
+            "tp": 3609.0351499999997,
+            "time": "2026-12-01 09:45:00",
             "status": "PENDING"
         },
         "cooldown_until": null
     },
     "XAUUSD_30m": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "SHORT",
+            "entry": 3655.385,
+            "sl": 3667.825,
+            "tp": 3640.083800000001,
+            "time": "2026-12-01 09:00:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "XAUUSD_1h": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "SHORT",
+            "entry": 3655.385,
+            "sl": 3677.56,
+            "tp": 3628.1097500000005,
+            "time": "2026-12-01 09:00:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "XAUUSD_4h": {
@@ -35,39 +42,102 @@
         "cooldown_until": null
     },
     "EURUSD_30m": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "SHORT",
+            "entry": 1.09166,
+            "sl": 1.0921,
+            "tp": 1.0911188,
+            "time": "2026-12-01 09:00:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "EURUSD_1h": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "SHORT",
+            "entry": 1.0916,
+            "sl": 1.09256,
+            "tp": 1.0904192,
+            "time": "2026-12-01 08:00:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "GBPUSD_30m": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "SHORT",
+            "entry": 1.3065,
+            "sl": 1.30728,
+            "tp": 1.3055406,
+            "time": "2026-12-01 09:00:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "GBPUSD_1h": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "SHORT",
+            "entry": 1.3073,
+            "sl": 1.30838,
+            "tp": 1.3059715999999997,
+            "time": "2026-12-01 08:00:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "USDJPY_30m": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "LONG",
+            "entry": 159.828,
+            "sl": 159.787,
+            "tp": 159.87843,
+            "time": "2026-12-01 09:00:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "USDJPY_1h": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "LONG",
+            "entry": 159.844,
+            "sl": 159.705,
+            "tp": 160.01496999999998,
+            "time": "2026-12-01 09:00:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "AUDUSD_30m": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "SHORT",
+            "entry": 0.6655,
+            "sl": 0.6662,
+            "tp": 0.664639,
+            "time": "2026-12-01 09:00:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "AUDUSD_1h": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "SHORT",
+            "entry": 0.66457,
+            "sl": 0.66568,
+            "tp": 0.6632047,
+            "time": "2026-12-01 09:00:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "USDCAD_30m": {
-        "active_trade": null,
+        "active_trade": {
+            "dir": "LONG",
+            "entry": 1.42572,
+            "sl": 1.42393,
+            "tp": 1.4279217000000004,
+            "time": "2026-12-01 09:00:00",
+            "status": "PENDING"
+        },
         "cooldown_until": null
     },
     "USDCAD_1h": {
